@@ -1,0 +1,7 @@
+Category,Item,Quantity,Supplier,Unit Cost (USD),Total Cost (USD)
+PCB manufacturing,JLCPCB order,1,JLCPCB,310.96,310.96
+Passive components,SMD resistors,2,Daraz,17.62,35.24
+Passive components,SMD capacitors,2,Daraz,16,32
+Passive components,Circular magnets, 1 pack, Daraz nepal, 6.76, 7.76
+Passive components,4s lipo, 1, Daraz nepal, 52.04, 52.04
+TOTAL,Total project cost,,,,438,,
